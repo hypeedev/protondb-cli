@@ -4,6 +4,7 @@ version = "1.1.1"
 edition = "2021"
 
 [dependencies]
+openssl = { version = "0.10", features = ["vendored"] }
 chrono = "0.4.38"
 chrono-humanize = "0.2.3"
 clap = { version = "4.5.11", features = ["derive"] }
